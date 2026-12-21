@@ -103,7 +103,7 @@ a.inline{font-weight:700;text-underline-offset:3px}
 .card--sm .desc{font-size:14.5px}
 
 /* travel */
-.passes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.passes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
 .pass{display:flex;flex-direction:column;min-width:0;background:var(--paper);border:1px solid var(--ink)}
 .pass-top{display:flex;justify-content:space-between;gap:8px;background:var(--ink);color:var(--paper);padding:9px 16px;font-family:var(--font-greek);font-size:13px;letter-spacing:.24em}
 .pass-top span:last-child{font-family:var(--font-body);letter-spacing:0;font-weight:700}
@@ -171,8 +171,6 @@ a.inline{font-weight:700;text-underline-offset:3px}
 
 @media (max-width:900px){
   .cols-3,.cols-4{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .passes{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .passes .pass:last-child{grid-column:1/-1}
   .days,.tba-grid{grid-template-columns:minmax(0,1fr)}
   .hoods,.tips{grid-template-columns:minmax(0,1fr)}
 }
@@ -371,7 +369,24 @@ a.inline{font-weight:700;text-underline-offset:3px}
         <div><dt>נחיתה</dt><dd class="num"><bdi dir="ltr">~12:25</bdi></dd></div>
       </dl>
     </div>
-    <div class="pass-stub">הסעה בוואן משדה התעופה לדירה · טרמינל בנתב״ג: לבדוק</div>
+    <div class="pass-stub">הסעה לדירה: נסגרה ✓ · טרמינל בנתב״ג: לבדוק</div>
+  </article>
+  <article class="pass" id="ride-ath">
+    <div class="pass-top"><span>ΜΕΤΑΦΟΡΑ</span><span>הסעה מהשדה</span></div>
+    <div class="pass-body">
+      <p class="route"><bdi>ATH <span aria-hidden="true">→</span> APT</bdi></p>
+      <p class="stay-name">מהשדה לדירה ביום הנחיתה · ההזמנה אושרה</p>
+      <dl class="pass-grid">
+        <div><dt>תאריך</dt><dd>ה׳ 31.12.2026</dd></div>
+        <div><dt>טיסה במעקב</dt><dd><bdi>Israir 6H563</bdi></dd></div>
+        <div><dt>איסוף</dt><dd>לפי הנחיתה <bdi class="num" dir="ltr">~12:25</bdi></dd></div>
+        <div><dt>הנהג מחכה</dt><dd>45 דק׳ מהנחיתה</dd></div>
+      </dl>
+      <p class="meta">הנהג עוקב אחרי הטיסה ומזיז את האיסוף אם יש עיכוב. מהרגע שנוחתים יש 45 דקות לצאת מהמטוס ולהגיע לנקודת המפגש.</p>
+      <p class="meta"><b>איסוף:</b> נמל התעופה של אתונה <bdi dir="ltr">(ATH), Attiki Odos, Spata 19019</bdi> · <b>הורדה:</b> הדירה</p>
+      <p class="meta"><b>איפה פוגשים את הנהג:</b> באפליקציה שבה הוזמנה הנסיעה, בלשונית ״פרטי האיסוף״. שם החברה והנהג: עוד לא ידועים.</p>
+    </div>
+    <div class="pass-stub">מספר אישור <bdi class="num" dir="ltr">167926316</bdi> · האישור נשלח למייל של ענבר</div>
   </article>
   <article class="pass">
     <div class="pass-top"><span>ΕΠΙΣΤΡΟΦΗ</span><span>חזור</span></div>
